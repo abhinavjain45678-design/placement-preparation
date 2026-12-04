@@ -1,0 +1,6 @@
+{
+  "name": "PrepAI",
+  "description": "Prepare Smarter. Practice Better. Get Placed. An AI-powered campus placement and technical interview preparation platform for engineering students and fresh graduates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

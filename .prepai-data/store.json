@@ -1,0 +1,992 @@
+{
+  "users": [
+    {
+      "id": "demo-student-0001",
+      "email": "demo@prepai.edu",
+      "fullName": "Aarav Sharma (Demo)",
+      "role": "student",
+      "college": "National Institute of Technology",
+      "degree": "B.Tech",
+      "branch": "Computer Science & Engineering",
+      "graduationYear": 2027,
+      "currentSemester": 7,
+      "targetCompanies": [
+        "Amazon",
+        "TCS",
+        "Infosys",
+        "Microsoft"
+      ],
+      "preferredLanguage": "java",
+      "prepLevel": "Intermediate",
+      "onboardingCompleted": true,
+      "isDemoAccount": true,
+      "plan": "pro",
+      "passwordHash": "3c09d151d944fb399b9c47604d56f0a8:2531452bcea5887bd3aa59be55ed4ede1d891290973d8f2ce185fcd47df3f9a4f8d35f4fbf2a8cacdf993b05b3b65f813131d5f55436cf20f1c1331ac3406a70",
+      "createdAt": "2026-12-03T20:15:36.279Z",
+      "updatedAt": "2026-12-03T20:15:36.279Z"
+    }
+  ],
+  "preferences": [
+    {
+      "userId": "demo-student-0001",
+      "theme": "dark",
+      "dailyGoalCoding": 2,
+      "dailyGoalAptitude": 10,
+      "dailyGoalTechConcepts": 5,
+      "dailyGoalInterview": 1,
+      "emailNotifications": true,
+      "streakReminders": true,
+      "updatedAt": "2026-12-03T20:15:36.279Z"
+    }
+  ],
+  "customCodingProblems": [],
+  "customMcqQuestions": [
+    {
+      "id": "aiq-8b2082d5-0555-457f-9622-f3df2244650e",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A and B can complete a project in 12 days and 18 days respectively. They work together for 4 days, after which A leaves. How many more days will B take to finish the remaining work?",
+      "options": [
+        "6 days",
+        "8 days",
+        "10 days",
+        "12 days"
+      ],
+      "correctAnswer": "8 days",
+      "explanation": "Let the total work be LCM(12, 18) = 36 units. A's daily rate = 36 / 12 = 3 units/day, and B's daily rate = 36 / 18 = 2 units/day. Together in 4 days, they complete 4 * (3 + 2) = 20 units. Remaining work = 36 - 20 = 16 units. Time taken by B alone = 16 / 2 = 8 days."
+    },
+    {
+      "id": "aiq-5294968c-0e4d-4535-b9d3-21fa62259421",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A shopkeeper marks an article 40% above its cost price and gives a discount of 25% on the marked price. What is his overall profit or loss percentage?",
+      "options": [
+        "5% profit",
+        "5% loss",
+        "10% profit",
+        "15% profit"
+      ],
+      "correctAnswer": "5% profit",
+      "explanation": "Let the cost price be 100. Marked price = 100 + 40% of 100 = 140. Discount = 25% of 140 = 35. Selling price = 140 - 35 = 105. Profit = 105 - 100 = 5, which is a 5% profit."
+    },
+    {
+      "id": "aiq-faea5818-9a35-43b1-b421-d2816e7d3bc8",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A train 180 meters long is running at a speed of 72 km/h. How long will it take to cross a platform 220 meters long?",
+      "options": [
+        "15 seconds",
+        "18 seconds",
+        "20 seconds",
+        "25 seconds"
+      ],
+      "correctAnswer": "20 seconds",
+      "explanation": "Speed in m/s = 72 * (5 / 18) = 20 m/s. Total distance to cover = length of train + length of platform = 180 + 220 = 400 meters. Time = 400 / 20 = 20 seconds."
+    },
+    {
+      "id": "aiq-10c728eb-1a27-41ff-ad0f-7cb5b5cd2260",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A bag contains 5 red balls and 3 blue balls. If two balls are drawn at random without replacement, what is the probability that both balls are red?",
+      "options": [
+        "5/14",
+        "3/14",
+        "5/28",
+        "25/64"
+      ],
+      "correctAnswer": "5/14",
+      "explanation": "Total balls = 5 + 3 = 8. Total ways to draw 2 balls = 8C2 = (8 * 7) / 2 = 28. Ways to draw 2 red balls = 5C2 = (5 * 4) / 2 = 10. Probability = 10 / 28 = 5 / 14."
+    },
+    {
+      "id": "aiq-7ed5d42f-6e63-49b4-a86c-a69a157eaf4c",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "What is the difference between the compound interest and simple interest on a sum of Rs. 8,000 at 10% per annum for 2 years, compounded annually?",
+      "options": [
+        "Rs. 60",
+        "Rs. 80",
+        "Rs. 100",
+        "Rs. 120"
+      ],
+      "correctAnswer": "Rs. 80",
+      "explanation": "Simple Interest for 2 years = (8000 * 10 * 2) / 100 = Rs. 1,600. Compound Interest for 2 years = 8000 * ((1 + 10/100)^2 - 1) = 8000 * (1.21 - 1) = Rs. 1,680. Difference = 1680 - 1600 = Rs. 80."
+    },
+    {
+      "id": "aiq-d7173fad-3200-494b-9360-7fbb8f52bbdc",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A can complete a project in 18 days and B can complete the same project in 27 days. They start working together, and after 6 days B leaves. In how many more days will A finish the remaining work?",
+      "options": [
+        "6 days",
+        "8 days",
+        "9 days",
+        "10 days"
+      ],
+      "correctAnswer": "8 days",
+      "explanation": "Assume total work is LCM(18, 27) = 54 units. A does 54/18 = 3 units/day and B does 54/27 = 2 units/day. Together they do 5 units/day, completing 6 * 5 = 30 units in 6 days. Remaining work = 54 - 30 = 24 units. A finishes the remaining work in 24/3 = 8 days."
+    },
+    {
+      "id": "aiq-8d4c7c8a-df63-4f7a-bcf6-170d9fa1692d",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A shopkeeper marks an article 40% above its cost price and gives a discount of 25% on the marked price. If he sells the article for Rs. 630, what is his profit?",
+      "options": [
+        "Rs. 25",
+        "Rs. 30",
+        "Rs. 35",
+        "Rs. 45"
+      ],
+      "correctAnswer": "Rs. 30",
+      "explanation": "Let the cost price be x. Marked price = 1.4x. Selling price after 25% discount = 0.75 * 1.4x = 1.05x. Given 1.05x = 630, so x = 630 / 1.05 = Rs. 600. Profit = 630 - 600 = Rs. 30."
+    },
+    {
+      "id": "aiq-ddf15721-e575-4e8f-a3ad-8d0dd0b1eb80",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A train 180 meters long passes a pole in 9 seconds. How long will it take to cross a platform 320 meters long at the same speed?",
+      "options": [
+        "20 seconds",
+        "22 seconds",
+        "25 seconds",
+        "28 seconds"
+      ],
+      "correctAnswer": "25 seconds",
+      "explanation": "Speed of the train = 180 / 9 = 20 m/s. Total distance to cross the platform = length of train + length of platform = 180 + 320 = 500 meters. Time taken = 500 / 20 = 25 seconds."
+    },
+    {
+      "id": "aiq-c9875bb2-ff13-4a71-9014-9d94f06849c4",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A 60-liter mixture contains milk and water in the ratio 7:5. How much water must be added to this mixture so that the ratio of milk to water becomes 7:9?",
+      "options": [
+        "15 liters",
+        "18 liters",
+        "20 liters",
+        "24 liters"
+      ],
+      "correctAnswer": "20 liters",
+      "explanation": "Initial milk = (7/12) * 60 = 35 liters, and initial water = (5/12) * 60 = 25 liters. Since only water is added, milk remains 35 liters. For the new ratio 7:9, 7 parts = 35 liters, so 1 part = 5 liters. New water quantity = 9 * 5 = 45 liters. Water to be added = 45 - 25 = 20 liters."
+    },
+    {
+      "id": "aiq-a95cf3dc-5295-48a5-9b6e-73b8cda8af74",
+      "module": "aptitude",
+      "section": "Quantitative Aptitude",
+      "topic": "Mixed Quantitative Aptitude",
+      "difficulty": "Medium",
+      "format": "single-mcq",
+      "question": "A committee of 4 members is to be formed from 5 men and 4 women. What is the probability that the committee consists of exactly 2 men and 2 women?",
+      "options": [
+        "5/21",
+        "10/21",
+        "11/21",
+        "8/21"
+      ],
+      "correctAnswer": "10/21",
+      "explanation": "Total ways to choose 4 people from 9 = C(9, 4) = (9 * 8 * 7 * 6) / (4 * 3 * 2 * 1) = 126. Favorable ways to choose 2 men from 5 and 2 women from 4 = C(5, 2) * C(4, 2) = 10 * 6 = 60. Probability = 60 / 126 = 10/21."
+    }
+  ],
+  "customCompanies": [],
+  "codingSubmissions": [
+    {
+      "id": "demo-sub-1",
+      "userId": "demo-student-0001",
+      "problemId": "dsa-pair-sum",
+      "language": "java",
+      "code": "import java.util.*;\n\nclass Solution {\n    public int[] targetPair(int[] nums, int target) {\n        Map<Integer, Integer> seen = new HashMap<>();\n        for (int i = 0; i < nums.length; i++) {\n            int complement = target - nums[i];\n            if (seen.containsKey(complement)) {\n                return new int[]{seen.get(complement), i};\n            }\n            seen.put(nums[i], i);\n        }\n        return new int[]{};\n    }\n}",
+      "status": "Accepted",
+      "passedTests": 3,
+      "totalTests": 3,
+      "executionMode": "static-analysis",
+      "feedback": "All structural and edge-case checks passed in O(n) time.",
+      "runtimeMs": 14,
+      "createdAt": "2026-12-01T20:15:36.342Z"
+    },
+    {
+      "id": "demo-sub-2",
+      "userId": "demo-student-0001",
+      "problemId": "dsa-max-subarray",
+      "language": "java",
+      "code": "class Solution {\n    public int maxGain(int[] gains) {\n        int current = gains[0];\n        int best = gains[0];\n        for (int i = 1; i < gains.length; i++) {\n            current = Math.max(gains[i], current + gains[i]);\n            best = Math.max(best, current);\n        }\n        return best;\n    }\n}",
+      "status": "Accepted",
+      "passedTests": 3,
+      "totalTests": 3,
+      "executionMode": "static-analysis",
+      "feedback": "Kadane’s O(n) optimal solution verified.",
+      "runtimeMs": 11,
+      "createdAt": "2026-12-02T20:15:36.342Z"
+    },
+    {
+      "id": "demo-sub-3",
+      "userId": "demo-student-0001",
+      "problemId": "dsa-anagram-check",
+      "language": "java",
+      "code": "class Solution {\n    public boolean isAnagram(String s, String t) {\n        if (s.length() != t.length()) return false;\n        int[] freq = new int[26];\n        for (int i = 0; i < s.length(); i++) {\n            freq[s.charAt(i) - 'a']++;\n            freq[t.charAt(i) - 'a']--;\n        }\n        for (int count : freq) {\n            if (count != 0) return false;\n        }\n        return true;\n    }\n}",
+      "status": "Accepted",
+      "passedTests": 3,
+      "totalTests": 3,
+      "executionMode": "static-analysis",
+      "feedback": "O(n) frequency count verified.",
+      "runtimeMs": 9,
+      "createdAt": "2026-12-03T20:15:36.279Z"
+    },
+    {
+      "id": "demo-sub-4",
+      "userId": "demo-student-0001",
+      "problemId": "dsa-valid-brackets",
+      "language": "java",
+      "code": "import java.util.*;\n\nclass Solution {\n    public boolean isValid(String s) {\n        Deque<Character> stack = new ArrayDeque<>();\n        for (char c : s.toCharArray()) {\n            if (c == '(') stack.push(')');\n            else if (c == '{') stack.push('}');\n            else if (c == '[') stack.push(']');\n            else if (stack.isEmpty() || stack.pop() != c) return false;\n        }\n        return stack.isEmpty();\n    }\n}",
+      "status": "Accepted",
+      "passedTests": 3,
+      "totalTests": 3,
+      "executionMode": "static-analysis",
+      "feedback": "Stack LIFO validation verified.",
+      "runtimeMs": 10,
+      "createdAt": "2026-12-03T20:15:36.279Z"
+    },
+    {
+      "id": "sub-39137ca1-90a7-446b-a91d-a2c7b3d681db",
+      "userId": "demo-student-0001",
+      "problemId": "dsa-pair-sum",
+      "language": "javascript",
+      "code": "function targetPair(nums, target) {\n  const seen = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const comp = target - nums[i];\n    if (seen.has(comp)) return [seen.get(comp), i];\n    seen.set(nums[i], i);\n  }\n  return [];\n}",
+      "status": "Accepted",
+      "passedTests": 3,
+      "totalTests": 3,
+      "executionMode": "sandbox",
+      "feedback": "All 3/3 test cases passed in isolated JavaScript sandbox (1ms).",
+      "runtimeMs": 1,
+      "createdAt": "2026-12-04T11:32:43.409Z"
+    },
+    {
+      "id": "sub-0cb8bde7-6175-4458-8f73-5f25f584dbd1",
+      "userId": "demo-student-0001",
+      "problemId": "dsa-pair-sum",
+      "language": "javascript",
+      "code": "function targetPair(nums, target) {\n  const seen = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const comp = target - nums[i];\n    if (seen.has(comp)) return [seen.get(comp), i];\n    seen.set(nums[i], i);\n  }\n  return [];\n}",
+      "status": "Accepted",
+      "passedTests": 3,
+      "totalTests": 3,
+      "executionMode": "sandbox",
+      "feedback": "All 3/3 test cases passed in isolated JavaScript sandbox (1ms).",
+      "runtimeMs": 1,
+      "createdAt": "2026-12-04T11:37:26.608Z"
+    },
+    {
+      "id": "sub-0417c713-4480-4ca5-8122-e0053ee8fee2",
+      "userId": "demo-student-0001",
+      "problemId": "dsa-pair-sum",
+      "language": "javascript",
+      "code": "function targetPair(nums, target) {\n  const seen = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const comp = target - nums[i];\n    if (seen.has(comp)) return [seen.get(comp), i];\n    seen.set(nums[i], i);\n  }\n  return [];\n}",
+      "status": "Accepted",
+      "passedTests": 3,
+      "totalTests": 3,
+      "executionMode": "sandbox",
+      "feedback": "All 3/3 test cases passed in isolated JavaScript sandbox (1ms).",
+      "runtimeMs": 1,
+      "createdAt": "2026-12-04T11:48:47.834Z"
+    }
+  ],
+  "testAttempts": [
+    {
+      "id": "demo-test-1",
+      "userId": "demo-student-0001",
+      "testType": "Aptitude Assessment",
+      "title": "Quantitative & Logical Sprint (Demo)",
+      "totalQuestions": 10,
+      "correctCount": 8,
+      "incorrectCount": 2,
+      "unattemptedCount": 0,
+      "negativeMarking": 0.25,
+      "score": 7.5,
+      "maxScore": 10,
+      "accuracy": 80,
+      "timeTakenSec": 420,
+      "topicBreakdown": [
+        {
+          "topic": "Percentages",
+          "correct": 3,
+          "total": 3,
+          "accuracy": 100
+        },
+        {
+          "topic": "Time and Work",
+          "correct": 2,
+          "total": 3,
+          "accuracy": 67
+        },
+        {
+          "topic": "Seating Arrangement",
+          "correct": 3,
+          "total": 4,
+          "accuracy": 75
+        }
+      ],
+      "createdAt": "2026-12-01T20:15:36.342Z"
+    },
+    {
+      "id": "demo-test-2",
+      "userId": "demo-student-0001",
+      "testType": "Technical MCQ",
+      "title": "Core Java & SQL Foundations (Demo)",
+      "totalQuestions": 8,
+      "correctCount": 7,
+      "incorrectCount": 1,
+      "unattemptedCount": 0,
+      "negativeMarking": 0,
+      "score": 7,
+      "maxScore": 8,
+      "accuracy": 88,
+      "timeTakenSec": 310,
+      "topicBreakdown": [
+        {
+          "topic": "Core Java",
+          "correct": 4,
+          "total": 4,
+          "accuracy": 100
+        },
+        {
+          "topic": "DBMS & SQL",
+          "correct": 3,
+          "total": 4,
+          "accuracy": 75
+        }
+      ],
+      "createdAt": "2026-12-02T20:15:36.342Z"
+    }
+  ],
+  "mockInterviews": [
+    {
+      "id": "demo-int-1",
+      "userId": "demo-student-0001",
+      "interviewType": "Java Interview",
+      "difficulty": "Medium",
+      "totalQuestions": 3,
+      "currentQuestionIndex": 3,
+      "status": "completed",
+      "aiMode": "demo",
+      "messages": [
+        {
+          "id": "m1",
+          "role": "interviewer",
+          "content": "How does Java HashMap handle hash collisions in Java 8 and later?",
+          "createdAt": "2026-12-02T20:15:36.342Z"
+        },
+        {
+          "id": "m2",
+          "role": "candidate",
+          "content": "HashMap uses separate chaining with linked lists in each bucket. Starting in Java 8, once a bucket exceeds 8 entries and table capacity is at least 64, it converts the linked list into a Red-Black Tree for O(log n) worst-case lookup.",
+          "evaluation": {
+            "technicalCorrectness": 90,
+            "conceptClarity": 86,
+            "communication": 84,
+            "structureScore": 85,
+            "relevance": 92,
+            "feedback": "Accurate explanation of treeification threshold and complexity improvement. Mentioning the untreeify threshold (6) and load factor (0.75) would make it complete.",
+            "idealAnswer": "Java 8 HashMap hashes keys into buckets using separate chaining. When collisions in a bucket exceed TREEIFY_THRESHOLD (8) and capacity >= 64, the bucket converts to a balanced Red-Black Tree (O(log n)). Resizing occurs at load factor 0.75."
+          },
+          "createdAt": "2026-12-02T20:15:36.342Z"
+        }
+      ],
+      "startedAt": "2026-12-02T20:15:36.342Z",
+      "completedAt": "2026-12-02T20:23:36.342Z",
+      "durationSec": 480,
+      "report": {
+        "overallScore": 84,
+        "skillScores": {
+          "technicalCorrectness": 88,
+          "conceptClarity": 85,
+          "communication": 82,
+          "problemSolving": 83,
+          "answerStructure": 84,
+          "relevance": 86
+        },
+        "strongAreas": [
+          "Java Collections internals",
+          "Time complexity reasoning",
+          "Clear structured definitions"
+        ],
+        "weakAreas": [
+          "Edge-case concurrency details",
+          "SQL execution plan optimization"
+        ],
+        "suggestedImprovements": [
+          "Quantify tradeoffs (load factor, space overhead) proactively.",
+          "Include a 2-line code example when explaining OOP or multithreading."
+        ],
+        "recommendedTopics": [
+          "ConcurrentHashMap internals",
+          "JVM Garbage Collection",
+          "SQL Composite Indexing"
+        ],
+        "modalityNote": "Scores are derived strictly from written response content, clarity, and structure. Text-based evaluation does not measure vocal tone or body language."
+      }
+    },
+    {
+      "id": "int-e74c6987-4d93-4a8e-beb8-3b4b9ad61ea4",
+      "userId": "demo-student-0001",
+      "interviewType": "Technical Interview",
+      "difficulty": "Medium",
+      "totalQuestions": 3,
+      "currentQuestionIndex": 0,
+      "status": "in_progress",
+      "aiMode": "demo",
+      "messages": [
+        {
+          "id": "im-d6597c24-b763-49a8-bba5-7f6140db1ff1",
+          "role": "interviewer",
+          "content": "Explain how virtual memory and paging allow processes to use more memory than physically available RAM.",
+          "createdAt": "2026-12-03T20:16:06.430Z"
+        }
+      ],
+      "startedAt": "2026-12-03T20:16:06.430Z",
+      "durationSec": 0
+    },
+    {
+      "id": "int-589ae71f-ed41-445e-a675-5fcee0fb43a1",
+      "userId": "demo-student-0001",
+      "interviewType": "Technical Interview",
+      "difficulty": "Medium",
+      "totalQuestions": 3,
+      "currentQuestionIndex": 0,
+      "status": "in_progress",
+      "aiMode": "live",
+      "messages": [
+        {
+          "id": "im-de51794c-d588-49df-ab8b-c7e85de349ba",
+          "role": "interviewer",
+          "content": "Can you explain how a hash map works internally, specifically focusing on how it handles hash collisions and maintains its average time complexity?",
+          "createdAt": "2026-12-04T10:07:09.061Z"
+        }
+      ],
+      "startedAt": "2026-12-04T10:07:09.061Z",
+      "durationSec": 0
+    },
+    {
+      "id": "int-559fd331-6374-481f-93c0-b8c74cee5816",
+      "userId": "demo-student-0001",
+      "interviewType": "Technical Interview",
+      "difficulty": "Medium",
+      "totalQuestions": 3,
+      "currentQuestionIndex": 0,
+      "status": "in_progress",
+      "aiMode": "live",
+      "messages": [
+        {
+          "id": "im-91ea2fd1-95eb-4ecb-877a-13a40ad2f518",
+          "role": "interviewer",
+          "content": "How does a hash table work internally to store and retrieve data in O(1) average time, and how does it handle hash collisions?",
+          "createdAt": "2026-12-04T11:04:05.152Z"
+        }
+      ],
+      "startedAt": "2026-12-04T11:04:05.152Z",
+      "durationSec": 0
+    },
+    {
+      "id": "int-8d9cef10-6aa2-4521-9c26-2b290e297865",
+      "userId": "demo-student-0001",
+      "interviewType": "Technical Interview",
+      "difficulty": "Medium",
+      "totalQuestions": 3,
+      "currentQuestionIndex": 1,
+      "status": "in_progress",
+      "aiMode": "demo",
+      "messages": [
+        {
+          "id": "im-645bc8b8-e0a0-4d3d-92ee-cc520487c001",
+          "role": "interviewer",
+          "content": "Explain how virtual memory and paging allow processes to use more memory than physically available RAM.",
+          "createdAt": "2026-12-04T12:06:51.535Z"
+        },
+        {
+          "id": "im-6e22a74d-d277-4956-ae62-f03bd43558d7",
+          "role": "candidate",
+          "content": "I first clarify input constraints and edge cases, then explain a clean O(n) hash map solution with dry run and time/space complexity tradeoffs before writing modular code.",
+          "evaluation": {
+            "technicalCorrectness": 0,
+            "conceptClarity": 0,
+            "communication": 20,
+            "structureScore": 15,
+            "relevance": 0,
+            "feedback": "Your written response does not address the question about virtual memory and paging. Instead, it describes a generic workflow for solving a data structures and algorithms coding problem using a hash map. Because none of the required operating systems concepts are mentioned, the answer lacks technical correctness and relevance. To improve, focus directly on explaining virtual address spaces, page tables, the Memory Management Unit, demand paging, page faults, and swapping between RAM and disk storage.",
+            "idealAnswer": "Virtual memory provides each process with an isolated, contiguous virtual address space that is decoupled from physical RAM. The operating system and hardware Memory Management Unit (MMU) divide virtual memory into fixed-size blocks called pages and physical RAM into matching blocks called frames, using per-process page tables (cached in the TLB) to map virtual pages to physical frames. Because a process does not need all of its pages in RAM at the same time, the OS uses demand paging: only actively used pages are loaded into physical frames, while inactive pages reside on secondary storage such as a swap partition or page file. When a process accesses a virtual page not currently in RAM, the CPU triggers a page fault, prompting the OS to load the required page from disk into a free frame—or evict an existing page to disk using a replacement policy like LRU if RAM is full—allowing total virtual memory across processes to exceed physical RAM capacity."
+          },
+          "createdAt": "2026-12-04T12:06:56.764Z"
+        },
+        {
+          "id": "im-c9a15ef0-12c0-4663-9c39-20253981d936",
+          "role": "interviewer",
+          "content": "That sounds like an approach for a coding problem rather than virtual memory—focusing on operating systems, what happens step-by-step when a process accesses a virtual address that is not currently mapped in physical RAM (a page fault)?",
+          "createdAt": "2026-12-04T12:07:00.432Z"
+        }
+      ],
+      "startedAt": "2026-12-04T12:06:51.535Z",
+      "durationSec": 0
+    }
+  ],
+  "studyPlans": [
+    {
+      "id": "demo-plan-0001",
+      "userId": "demo-student-0001",
+      "title": "7-Day Amazon & Campus Sprint (Demo)",
+      "targetCompany": "Amazon",
+      "placementDate": "2027-01-02",
+      "dailyHours": 3,
+      "durationDays": 7,
+      "prepLevel": "Intermediate",
+      "weakSubjects": [
+        "Dynamic Programming",
+        "SQL Joins",
+        "Aptitude"
+      ],
+      "aiMode": "demo",
+      "tasks": [
+        {
+          "id": "demo-plan-0001-d1-t1",
+          "planId": "demo-plan-0001",
+          "dayNumber": 1,
+          "scheduledDate": "2026-12-01",
+          "category": "DSA",
+          "title": "Day 1: Arrays & Two Pointers (2 problems)",
+          "description": "Practice in your preferred language focusing on Intermediate complexity analysis and dry-run clarity for Amazon.",
+          "durationMins": 81,
+          "completed": true,
+          "completedAt": "2026-12-03T20:15:36.279Z"
+        },
+        {
+          "id": "demo-plan-0001-d1-t2",
+          "planId": "demo-plan-0001",
+          "dayNumber": 1,
+          "scheduledDate": "2026-12-01",
+          "category": "Aptitude",
+          "title": "Day 1: Quantitative: Percentages, Profit & Loss, Ratios (10 Qs)",
+          "description": "Timed sprint targeting >85% accuracy with shortcut review. Priority weak area: Dynamic Programming.",
+          "durationMins": 54,
+          "completed": true,
+          "completedAt": "2026-12-03T20:15:36.279Z"
+        },
+        {
+          "id": "demo-plan-0001-d1-t3",
+          "planId": "demo-plan-0001",
+          "dayNumber": 1,
+          "scheduledDate": "2026-12-01",
+          "category": "Company Prep",
+          "title": "Day 1: Amazon Track Revision (Dynamic Programming)",
+          "description": "Review Amazon assessment pattern, revise weak topic notes (Dynamic Programming), and log mistakes.",
+          "durationMins": 45,
+          "completed": true,
+          "completedAt": "2026-12-03T20:15:36.279Z"
+        },
+        {
+          "id": "demo-plan-0001-d2-t1",
+          "planId": "demo-plan-0001",
+          "dayNumber": 2,
+          "scheduledDate": "2026-12-02",
+          "category": "DSA",
+          "title": "Day 2: Strings & Sliding Window (2 problems)",
+          "description": "Practice in your preferred language focusing on Intermediate complexity analysis and dry-run clarity for Amazon.",
+          "durationMins": 81,
+          "completed": true,
+          "completedAt": "2026-12-03T20:15:36.279Z"
+        },
+        {
+          "id": "demo-plan-0001-d2-t2",
+          "planId": "demo-plan-0001",
+          "dayNumber": 2,
+          "scheduledDate": "2026-12-02",
+          "category": "Technical",
+          "title": "Day 2: DBMS Normalization, SQL Joins & Indexing",
+          "description": "Revise 5 core interview concepts, write concise definitions, and complete the topic MCQ check.",
+          "durationMins": 54,
+          "completed": true,
+          "completedAt": "2026-12-03T20:15:36.279Z"
+        },
+        {
+          "id": "demo-plan-0001-d2-t3",
+          "planId": "demo-plan-0001",
+          "dayNumber": 2,
+          "scheduledDate": "2026-12-02",
+          "category": "Company Prep",
+          "title": "Day 2: Amazon Track Revision (SQL Joins)",
+          "description": "Review Amazon assessment pattern, revise weak topic notes (SQL Joins), and log mistakes.",
+          "durationMins": 45,
+          "completed": true,
+          "completedAt": "2026-12-04T12:00:44.818Z"
+        },
+        {
+          "id": "demo-plan-0001-d3-t1",
+          "planId": "demo-plan-0001",
+          "dayNumber": 3,
+          "scheduledDate": "2026-12-03",
+          "category": "DSA",
+          "title": "Day 3: Hashing & Frequency Maps (2 problems)",
+          "description": "Practice in your preferred language focusing on Intermediate complexity analysis and dry-run clarity for Amazon.",
+          "durationMins": 81,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d3-t2",
+          "planId": "demo-plan-0001",
+          "dayNumber": 3,
+          "scheduledDate": "2026-12-03",
+          "category": "Aptitude",
+          "title": "Day 3: Logical Reasoning: Syllogisms, Seating & Blood Relations (10 Qs)",
+          "description": "Timed sprint targeting >85% accuracy with shortcut review. Priority weak area: Aptitude.",
+          "durationMins": 54,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d3-t3",
+          "planId": "demo-plan-0001",
+          "dayNumber": 3,
+          "scheduledDate": "2026-12-03",
+          "category": "Interview",
+          "title": "Day 3: Amazon Mock Interview & HR Review",
+          "description": "Complete 1 structured AI mock interview and polish 2 HR behavioral stories using STAR format.",
+          "durationMins": 45,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d4-t1",
+          "planId": "demo-plan-0001",
+          "dayNumber": 4,
+          "scheduledDate": "2026-12-04",
+          "category": "DSA",
+          "title": "Day 4: Linked Lists & Fast/Slow Pointers (2 problems)",
+          "description": "Practice in your preferred language focusing on Intermediate complexity analysis and dry-run clarity for Amazon.",
+          "durationMins": 81,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d4-t2",
+          "planId": "demo-plan-0001",
+          "dayNumber": 4,
+          "scheduledDate": "2026-12-04",
+          "category": "Technical",
+          "title": "Day 4: Computer Networks OSI, TCP/UDP & HTTP/DNS",
+          "description": "Revise 5 core interview concepts, write concise definitions, and complete the topic MCQ check.",
+          "durationMins": 54,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d4-t3",
+          "planId": "demo-plan-0001",
+          "dayNumber": 4,
+          "scheduledDate": "2026-12-04",
+          "category": "Company Prep",
+          "title": "Day 4: Amazon Track Revision (Dynamic Programming)",
+          "description": "Review Amazon assessment pattern, revise weak topic notes (Dynamic Programming), and log mistakes.",
+          "durationMins": 45,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d5-t1",
+          "planId": "demo-plan-0001",
+          "dayNumber": 5,
+          "scheduledDate": "2026-12-05",
+          "category": "DSA",
+          "title": "Day 5: Stacks, Queues & Binary Search (2 problems)",
+          "description": "Practice in your preferred language focusing on Intermediate complexity analysis and dry-run clarity for Amazon.",
+          "durationMins": 81,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d5-t2",
+          "planId": "demo-plan-0001",
+          "dayNumber": 5,
+          "scheduledDate": "2026-12-05",
+          "category": "Aptitude",
+          "title": "Day 5: Data Interpretation & Probability Sprint (10 Qs)",
+          "description": "Timed sprint targeting >85% accuracy with shortcut review. Priority weak area: SQL Joins.",
+          "durationMins": 54,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d5-t3",
+          "planId": "demo-plan-0001",
+          "dayNumber": 5,
+          "scheduledDate": "2026-12-05",
+          "category": "Company Prep",
+          "title": "Day 5: Amazon Track Revision (SQL Joins)",
+          "description": "Review Amazon assessment pattern, revise weak topic notes (SQL Joins), and log mistakes.",
+          "durationMins": 45,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d6-t1",
+          "planId": "demo-plan-0001",
+          "dayNumber": 6,
+          "scheduledDate": "2026-12-06",
+          "category": "DSA",
+          "title": "Day 6: Trees, BST & Recursion (2 problems)",
+          "description": "Practice in your preferred language focusing on Intermediate complexity analysis and dry-run clarity for Amazon.",
+          "durationMins": 81,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d6-t2",
+          "planId": "demo-plan-0001",
+          "dayNumber": 6,
+          "scheduledDate": "2026-12-06",
+          "category": "Technical",
+          "title": "Day 6: Core Java OOP, Collections & JVM internals",
+          "description": "Revise 5 core interview concepts, write concise definitions, and complete the topic MCQ check.",
+          "durationMins": 54,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d6-t3",
+          "planId": "demo-plan-0001",
+          "dayNumber": 6,
+          "scheduledDate": "2026-12-06",
+          "category": "Interview",
+          "title": "Day 6: Amazon Mock Interview & HR Review",
+          "description": "Complete 1 structured AI mock interview and polish 2 HR behavioral stories using STAR format.",
+          "durationMins": 45,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d7-t1",
+          "planId": "demo-plan-0001",
+          "dayNumber": 7,
+          "scheduledDate": "2026-12-07",
+          "category": "DSA",
+          "title": "Day 7: Dynamic Programming & Graphs (2 problems)",
+          "description": "Practice in your preferred language focusing on Intermediate complexity analysis and dry-run clarity for Amazon.",
+          "durationMins": 81,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d7-t2",
+          "planId": "demo-plan-0001",
+          "dayNumber": 7,
+          "scheduledDate": "2026-12-07",
+          "category": "Aptitude",
+          "title": "Day 7: Quantitative: Time & Work, Speed & Distance (10 Qs)",
+          "description": "Timed sprint targeting >85% accuracy with shortcut review. Priority weak area: Dynamic Programming.",
+          "durationMins": 54,
+          "completed": false
+        },
+        {
+          "id": "demo-plan-0001-d7-t3",
+          "planId": "demo-plan-0001",
+          "dayNumber": 7,
+          "scheduledDate": "2026-12-07",
+          "category": "Interview",
+          "title": "Day 7: Amazon Mock Interview & HR Review",
+          "description": "Complete 1 structured AI mock interview and polish 2 HR behavioral stories using STAR format.",
+          "durationMins": 45,
+          "completed": false
+        },
+        {
+          "id": "tsk-d0782d6f-4c3e-4d64-843a-38e1b9d84e2f",
+          "planId": "demo-plan-0001",
+          "dayNumber": 22,
+          "scheduledDate": "2026-12-04",
+          "category": "DSA",
+          "title": "Review Graph BFS and DFS",
+          "description": "Custom placement study task",
+          "durationMins": 45,
+          "completed": false
+        }
+      ],
+      "createdAt": "2026-12-01T20:15:36.342Z"
+    }
+  ],
+  "userProgress": [
+    {
+      "userId": "demo-student-0001",
+      "solvedProblemIds": [
+        "dsa-pair-sum",
+        "dsa-max-subarray",
+        "dsa-anagram-check",
+        "dsa-valid-brackets"
+      ],
+      "completedTechTopicIds": [
+        "java-oop",
+        "java-collections",
+        "dbms-normalization",
+        "os-core"
+      ],
+      "completedAiMlTopicIds": [
+        "aiml-foundations",
+        "aiml-rag-embeddings"
+      ],
+      "companyChecklistDone": {
+        "comp-tcs": [
+          "Complete Quant & Verbal timed sprint",
+          "Revise Core Java & SQL Joins"
+        ],
+        "comp-amazon": [
+          "Complete Trees, Graphs & DP practice"
+        ]
+      },
+      "recentItems": [
+        {
+          "title": "Aptitude Practice (Mixed Quantitative Aptitude)",
+          "module": "Aptitude",
+          "route": "aptitude",
+          "accessedAt": "2026-12-04T12:00:40.097Z"
+        },
+        {
+          "title": "Target Pair Indices (Arrays)",
+          "module": "DSA Practice",
+          "route": "dsa",
+          "accessedAt": "2026-12-04T11:48:47.834Z"
+        },
+        {
+          "title": "Collections Framework & Java 8",
+          "module": "Technical Prep",
+          "route": "technical",
+          "accessedAt": "2026-12-03T20:15:36.279Z"
+        },
+        {
+          "title": "RAG, Embeddings & Vector DBs",
+          "module": "AI & ML",
+          "route": "aiml",
+          "accessedAt": "2026-12-03T20:15:36.279Z"
+        }
+      ]
+    }
+  ],
+  "dailyActivity": {
+    "demo-student-0001": [
+      {
+        "date": "2026-11-27",
+        "codingSolved": 1,
+        "aptitudeSolved": 6,
+        "techConceptsRevised": 2,
+        "interviewsCompleted": 0,
+        "studyMinutes": 55
+      },
+      {
+        "date": "2026-11-28",
+        "codingSolved": 2,
+        "aptitudeSolved": 8,
+        "techConceptsRevised": 3,
+        "interviewsCompleted": 0,
+        "studyMinutes": 75
+      },
+      {
+        "date": "2026-11-29",
+        "codingSolved": 1,
+        "aptitudeSolved": 5,
+        "techConceptsRevised": 4,
+        "interviewsCompleted": 0,
+        "studyMinutes": 60
+      },
+      {
+        "date": "2026-11-30",
+        "codingSolved": 2,
+        "aptitudeSolved": 10,
+        "techConceptsRevised": 2,
+        "interviewsCompleted": 0,
+        "studyMinutes": 90
+      },
+      {
+        "date": "2026-12-01",
+        "codingSolved": 2,
+        "aptitudeSolved": 12,
+        "techConceptsRevised": 3,
+        "interviewsCompleted": 0,
+        "studyMinutes": 105
+      },
+      {
+        "date": "2026-12-02",
+        "codingSolved": 2,
+        "aptitudeSolved": 8,
+        "techConceptsRevised": 5,
+        "interviewsCompleted": 1,
+        "studyMinutes": 120
+      },
+      {
+        "date": "2026-12-03",
+        "codingSolved": 2,
+        "aptitudeSolved": 6,
+        "techConceptsRevised": 3,
+        "interviewsCompleted": 0,
+        "studyMinutes": 80
+      },
+      {
+        "date": "2026-12-04",
+        "codingSolved": 3,
+        "aptitudeSolved": 0,
+        "techConceptsRevised": 0,
+        "interviewsCompleted": 0,
+        "studyMinutes": 107
+      }
+    ]
+  },
+  "chatSessions": [
+    {
+      "id": "demo-chat-1",
+      "userId": "demo-student-0001",
+      "title": "Java OOP & Placement Roadmap (Demo)",
+      "messages": [
+        {
+          "id": "cm-1",
+          "role": "user",
+          "content": "Explain OOP in Java with a concise placement-ready example.",
+          "createdAt": "2026-12-03T19:15:36.343Z"
+        },
+        {
+          "id": "cm-2",
+          "role": "assistant",
+          "aiMode": "demo",
+          "content": "### Core OOP Pillars in Java\n\n1. **Encapsulation**: Keep fields `private` and expose validated methods.\n2. **Abstraction**: Define contracts using `interface` or `abstract class`.\n3. **Inheritance**: Share behavior via `extends`.\n4. **Polymorphism**: Same method call dispatches dynamically at runtime.\n\n```java\ninterface Notification {\n    void send(String msg);\n}\nclass EmailNotification implements Notification {\n    public void send(String msg) { System.out.println(\"Email: \" + msg); }\n}\n```\n\n**Common Interview Follow-up:** Why does Java avoid multiple inheritance of classes? To eliminate the Diamond Problem ambiguity while still permitting multiple interface implementation.",
+          "createdAt": "2026-12-03T19:15:46.343Z"
+        }
+      ],
+      "createdAt": "2026-12-03T19:15:36.343Z",
+      "updatedAt": "2026-12-03T19:15:46.343Z"
+    }
+  ],
+  "hrPractice": [
+    {
+      "id": "demo-hr-1",
+      "userId": "demo-student-0001",
+      "category": "Tell me about yourself",
+      "question": "Tell me about yourself and what sparked your interest in software engineering.",
+      "userAnswer": "I am a final-year B.Tech CSE student focused on Java backend development and DSA. I built a campus placement tracker using React and PostgreSQL that helped 120 seniors organize interview prep.",
+      "score": 86,
+      "strengths": [
+        "Clear Present-Past structure",
+        "Quantified project impact (120 users)"
+      ],
+      "improvements": [
+        "Connect your skills explicitly to the target company’s engineering mission in the closing sentence."
+      ],
+      "polishedAnswer": "I am a final-year B.Tech Computer Science student specializing in Java backend engineering and algorithmic problem solving. Recently, I designed and shipped a full-stack campus prep tracker used by 120 graduating seniors, improving study tracking across DSA and SQL rounds. I am excited to bring this ownership and systems thinking to your entry-level engineering team.",
+      "followUpQuestion": "What was the hardest scaling or database schema challenge you solved in that project?",
+      "aiMode": "demo",
+      "createdAt": "2026-12-02T20:15:36.343Z"
+    }
+  ],
+  "passwordResets": []
+}
